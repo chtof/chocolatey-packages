@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://github.com//sq9fve/wsjt-z/releases/download/v2.0.20/wsjtz-3.0.0-2.0.20-win32.exe
-   x64: https://github.com//sq9fve/wsjt-z/releases/download/v2.0.20/wsjtz-3.0.0-2.0.20-win64.exe
+   x32: https://github.com//sq9fve/wsjt-z/releases/download/v2.0.21/wsjtz-3.0.0-2.0.21-win32.exe
+   x64: https://github.com//sq9fve/wsjt-z/releases/download/v2.0.21/wsjtz-3.0.0-2.0.21-win64.exe
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: F027FEEF308F3D50D7664E1BDA4D2D0654AAF13619A77A920A68129150C93018
-   checksum64: 7EDB9030E94989E6688A545A959E3548E36D20FFFA3A572302C52AD953A0B89C
+   checksum32: 5643C89230B80E0A440365D78C9882404DB6F44F454B8F7B1BF2CFA1993FCB59
+   checksum64: A7C5073362CD77E4AF23CFE3A2119D6DBA3BD3922E313EF86CCB2AC72D20B573
  
 File 'LICENSE.txt' is obtained from:
    https://github.com/sq9fve/wsjt-z/blob/master/COPYING
