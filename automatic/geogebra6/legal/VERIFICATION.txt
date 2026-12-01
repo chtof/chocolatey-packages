@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://download.geogebra.org/installers/6.0/graphing/GeoGebraGraphing-Windows-Installer-6-0-937-0.exe
-   x64: https://download.geogebra.org/installers/6.0/graphing/GeoGebraGraphing-Windows-Installer-6-0-937-0.exe
+   x32: https://download.geogebra.org/installers/6.0/graphing/GeoGebraGraphing-Windows-Installer-6-0-938-0.exe
+   x64: https://download.geogebra.org/installers/6.0/graphing/GeoGebraGraphing-Windows-Installer-6-0-938-0.exe
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 290AF55DE5EBC65549127C4DA1F76202C956D9E7583A69491AADBE5AAB3DAEED
-   checksum64: 290AF55DE5EBC65549127C4DA1F76202C956D9E7583A69491AADBE5AAB3DAEED
+   checksum32: E5775508EA3EA2F0DBC9FB91C2E0B8004F706B3A66EA1A45C0D24A58FB02A539
+   checksum64: E5775508EA3EA2F0DBC9FB91C2E0B8004F706B3A66EA1A45C0D24A58FB02A539
  
 File 'LICENSE.txt' is obtained from:
    https://www.geogebra.org/license
