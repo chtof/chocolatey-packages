@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
 
-  url           = 'https://engine.steelseriescdn.com/SteelSeriesGG124.0.0Setup.exe'
-  checksum      = '01af0c88c8e91fb932f26b2894ac73d1339f0e11903719fdcfd45067a19effc9'
+  url           = 'https://engine.steelseriescdn.com/SteelSeriesGG125.0.0Setup.exe'
+  checksum      = 'dab8c301c3b774aaf5652bff0f7f26c4f9d0a98171c45f6d8e0accb43f1b134c'
   checksumType  = 'sha256'
 
   silentArgs    = '/S'
