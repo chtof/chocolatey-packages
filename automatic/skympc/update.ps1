@@ -3,7 +3,7 @@
 function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 
 function global:au_GetLatest {
-  $releases = 'http://www.soramimi.jp/skympc'  
+  $releases = 'https://www.soramimi.jp/skympc/'  
   $regex    = '/SkyMPC-(?<Version>[\d\.]+)-windows.zip$'
   
   $download_page = (Invoke-WebRequest -Uri $releases -UseBasicParsing)
