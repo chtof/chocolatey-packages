@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>virtualmidisynth</id>
-    <version>2.14.1</version>
+    <version>2.14.2</version>
     <packageSourceUrl>https://github.com/chtof/chocolatey-packages/tree/master/automatic/virtualmidisynth</packageSourceUrl>
     <owners>chtof</owners>
     <title>VirtualMIDISynth</title>
@@ -21,7 +21,7 @@
     <summary>VirtualMIDISynth is a software MIDI synthesizer implemented as a Windows multimedia user driver, accessible as a standard MIDI Out device.</summary>
     <description><![CDATA[VirtualMIDISynth is a software MIDI synthesizer implemented as a Windows multimedia user driver, accessible as a standard MIDI Out device.
 
-It works on Windows **XP (SP3) / Vista (SP1) / 7 (SP1) / 8.x / 10 (both x86 and x64)**, and is based on the great [BASS library](http://www.un4seen.com) from un4seen.
+It works on Windows **XP (SP3) / Vista (SP1) / 7 (SP1) / 8.x / 10 / 11 (both x86 and x64)**, and is based on the great [BASS library](http://www.un4seen.com) from un4seen.
 
 ## Main features
 - User mode multimedia driver, no reboots, no [BSOD](http://www.wikipedia.org/wiki/BSOD)
