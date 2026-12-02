@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-win32.zip
-   x64: https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-win64.zip
+   x32: https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-win32.zip
+   x64: https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-win64.zip
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 1CBE4A380561F221EB1C1B8765D179F3F9E01DCACC94C7DD13D86581227AF375
-   checksum64: BEBCE52B58555D8208BF16767D0717788479FEF23C35EC8D7BF287774D641835
+   checksum32: A478EA518CEC4D6FB292FBAEB892896DA32C6BFF13E69C57FF662EB72AC78C90
+   checksum64: F83E985F3CAD0EA69BC121086A15F2FDB726F282FF5E429FE998DF91FA33D2FC
  
 File 'LICENSE.txt' is obtained from:
    https://raw.githubusercontent.com/minetest/minetest/master/LICENSE.txt
