@@ -3,7 +3,7 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
-  file        = "$toolsDir\CoolSoft_VirtualMIDISynth_2.14.1.exe"
+  file        = "$toolsDir\CoolSoft_VirtualMIDISynth_2.14.2.exe"
   silentArgs  = '/S'
 }
 
