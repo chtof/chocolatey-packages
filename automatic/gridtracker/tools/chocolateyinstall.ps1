@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName  = $env:ChocolateyPackageName
 
-  url          = 'https://download2.gridtracker.org/GridTracker2-2.261117.7-setup.exe'
-  checksum     = 'fc4e05660e0a05fbecf2116007d0e103dbe74bd45a5002d8f55623ace43cb261'
+  url          = 'https://download2.gridtracker.org/GridTracker2-2.261130.0-setup.exe'
+  checksum     = 'c1adc6c02e7e8d64adea751bc389e9bf7faf5c15c8a1ece42318252bc4ff1cc5'
   checksumType = 'sha256'
 
   silentArgs   = '/S'
