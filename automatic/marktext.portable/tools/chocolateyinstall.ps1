@@ -5,8 +5,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = "$toolsDir"
   
-  url64        = 'https://github.com//marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0.zip' 
-  checksum64   = '10ff69f91303f1009e7bdb1f490a4b30d716804ebc95b9e98c12b0c84cffa16f'
+  url64        = 'https://github.com//marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0.zip' 
+  checksum64   = '5128a043c6b450795e49804c18682c02b441f08cbc80fa9a46674a92aeda470d'
 
   checksumType = 'sha256'  
 }
