@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://github.com/horsicq/DIE-engine/releases/download/3.21/die_win32_portable_3.21_x86.zip
-   x64: https://github.com/horsicq/DIE-engine/releases/download/3.21/die_win64_portable_3.21_x64.zip
+   x32: https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win32_4.0.0.zip
+   x64: https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_4.0.0.zip
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 7D7195F757C45F6B69364D167C9958FA60339D53876A87E4A1EDBCBF67D1E477
-   checksum64: 078F2934F267392247F9C7B759A1C2457A48BC2000B25B80C2F129955EE4A3B9
+   checksum32: 3A736499B6426B2D90F953DDD94891E54A9EB94888FB19EF921BC27200EC1F4A
+   checksum64: 522A649E795123AB89BB7963E3B7C0B492AF5A1ECE8052F1DEE04F3D5CD58593
  
 File 'LICENSE.txt' is obtained from:
    https://raw.githubusercontent.com/horsicq/Detect-It-Easy/master/LICENSE

@@ -6,16 +6,16 @@ in verifying that this package's contents are trustworthy.
 Package can be verified like this:
  
 1. Download:   
-   x32: https://cytranet-dal.dl.sourceforge.net/project/cudatext/release/1.241.0.1/cudatext-windows-i386-1.241.0.1.zip
-   x64: https://netactuate.dl.sourceforge.net/project/cudatext/release/1.241.0.1/cudatext-windows-amd64-1.241.0.1.zip
+   x32: https://cfhcable.dl.sourceforge.net/project/cudatext/release/1.241.1.0/cudatext-windows-i386-1.241.1.0.zip
+   x64: https://phoenixnap.dl.sourceforge.net/project/cudatext/release/1.241.1.0/cudatext-windows-amd64-1.241.1.0.zip
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 2440536D8B1DC48C907D3C4F9377821F14581C69C3F9606FD7956F7FE00DF971
-   checksum64: 926AB394A272330EC265F9344BFBA55DE45ED55964EA503B4E08F8AE8CCB8CD6
+   checksum32: 4FFA6C01579DD45B87911861C7F30BE39A125CDB28D8AEB5ADB2BF8FE724D4CD
+   checksum64: 02C1017554226B189007B4F29DCE38A4C89494C30E87C3F3E852B302E607521F
  
 File 'LICENSE.txt' is obtained from:
    https://raw.githubusercontent.com/Alexey-T/CudaText/master/license.txt
