@@ -6,7 +6,7 @@
     <version>6.2.7</version>
     <packageSourceUrl>https://github.com/chtof/chocolatey-packages/tree/master/automatic/evga-precision-xoc</packageSourceUrl>
     <owners>chtof</owners>
-    <title>EVGA Precision XOC</title>
+    <title>[Deprecated] EVGA Precision XOC</title>
     <authors>EVGA® Corporation</authors>
     <projectUrl>https://www.evga.com/precisionxoc</projectUrl>
     <iconUrl>https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/automatic/evga-precision-xoc/evga-precision-xoc.png</iconUrl>
@@ -20,33 +20,9 @@
     <tags>evga-precision-xoc tune NVIDIA graphic card cooling performance</tags>
     <summary>This software allows you to fine tune your NVIDIA graphics card, maximizing cooling and performance.</summary>
     <description><![CDATA[
-## Unlock the Power of Pascal
-The next generation of EVGA Precision has arrived with EVGA Precision XOC. This software allows you to fine tune your NVIDIA graphics card, maximizing cooling and performance. This new version of Precision is built for the latest NVIDIA graphics cards and combines the best of EVGA Precision and EVGA OC Scanner to give you never before seen overclocking features and built in automatic tuning.
-## New Feature: EVGA LED SYNC!
-Sync your EVGA RGB Graphics Card, CLC Cooler or Chassis together with EVGA LED SYNC, now built into EVGA Precision XOC.
-## Exclusive features for EVGA graphics cards! These features will automatically enable on an EVGA graphics card:
-- DirectX 12 OSD Support – See the on screen display on DirectX 12 games.
-- EVGA GeForce 10 Series Only - EVGA OC ScannerX Integration – Automatically find your optimal voltage/frequency curve!
-- K-Boost Function – Maximize your clocks with this exclusive feature.
-- Select EVGA Cards - RGB LED control (on EVGA GeForce GTX 1080/1070 FTW)
-## Key Features
-- Full support for NVIDIA GeForce GTX graphics cards
-- Dynamically set independent voltage/frequency points for ultimate control
-- Linear mode gives you one click overclocking
-- Use the Scan mode to find the optimal voltage/frequency curve for your card!
-- Full support for Microsoft DirectX 12 (EVGA card required)
-- OSD interface with RGB color support
-- GPU, Memory and Voltage Control
-- Custom Fan Control/Fan Curve
-- Profiling system allowing up to 10 profiles with hotkey
-- In game screenshot hotkey supports BMP and JPG
-- Much more!
-## System Requirements
-- GeForce GTX graphics card (EVGA card required for full version)
-- Microsoft Windows 10, 8.1, 8, 7, Vista
-*(11/2/17) Precision XOC version 6.2.2 is not fully compatible with EVGA Flow Control. If Flow Control is open when using the LED Sync feature, your EVGA CLC will not be detected in the LED Sync menu. If this happens, close EVGA Precision XOC and Flow Control, then restart EVGA Precision XOC to resolve the issue.
+EVGA Precision XOC is discontinued and is no longer developed.
 
-![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/automatic/evga-precision-xoc/screenshot.png)
+EVGA explicitly confirmed this on June 20, 2019, when it introduced Precision X1 as its successor.
 ]]></description>
     <releaseNotes>https://www.evga.com/precisionxoc</releaseNotes>
   </metadata>
