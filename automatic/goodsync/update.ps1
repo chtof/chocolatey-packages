@@ -1,6 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 import-module au
 
+function global:au_BeforeUpdate {
+   Get-RemoteFiles -NoSuffix -Purge
+}
+
+
 function global:au_GetLatest {
     $releases     = 'https://www.goodsync.com/download?os=windows'
     $regexVersion = 'ver ([\d\.]+)\<'
@@ -14,7 +19,7 @@ function global:au_GetLatest {
 
     return @{
         Version     = $version
-        URL32       = 'https://www.goodsync.com/download/GoodSync-vsub-Server-Setup.exe'
+        URL32       = 'https://services.goodsync.com/download/GoodSync-vsub-Server-Setup.exe'
     }
 }
 
@@ -27,4 +32,4 @@ function global:au_SearchReplace {
     }
 }
 
-update -NoCheckUrl
+update -NoCheckUrl -checksumFor none
