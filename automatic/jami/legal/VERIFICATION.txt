@@ -14,7 +14,7 @@ Package can be verified like this:
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum64: 26E9FC6F1931243CD13EEAD23A580DAEE431235F2F769675A27B2A38EBF44E5F
+   checksum64: FF71A2D10D1089AF26100B5CEC8A11E23A162C4031D56C1CF1FB6E96C48FA91C
  
 File 'LICENSE.txt' is obtained from:
    https://www.gnu.org/licenses/gpl-3.0.txt

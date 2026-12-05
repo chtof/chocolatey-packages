@@ -5,12 +5,12 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = "$toolsDir"
 
-  url           = 'https://github.com//chrismaltby/gb-studio/releases/download/v4.3.2/gb-studio-windows-32bit-standalone.zip'
-  checksum      = '12b33de1a4bee199b903b11e58e342f6700512a055abf8a29ecc74fdbc193a02'
+  url           = 'https://github.com//chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-windows-32bit-standalone.zip'
+  checksum      = '7ca9c4b73d31610917dd187b3b064efddb43d210ea7abd19c49e22c17f54f22d'
   checksumType  = 'sha256'
 
-  url64         = 'https://github.com//chrismaltby/gb-studio/releases/download/v4.3.2/gb-studio-windows-64bit-standalone.zip'
-  checksum64    = '9afea7d8f3920991c3562fd69fa8a98aed7f29d231aa468bb4dbcf123b60db80'
+  url64         = 'https://github.com//chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-windows-64bit-standalone.zip'
+  checksum64    = '222d1597f5d46f1a74062f3872bfd5d3085adcd4eed206eb91b9478c08319077'
   checksumType64= 'sha256'
 }
 
