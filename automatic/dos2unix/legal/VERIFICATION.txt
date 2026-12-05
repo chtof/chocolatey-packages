@@ -19,4 +19,4 @@ Package can be verified like this:
    checksum64: 4DF2EEF2915CC3D9F6278B58EC3097D856CA60F6C803E5D60E4A9B616C1E94AA
  
 File 'LICENSE.txt' is obtained from:
-   https://waterlan.home.xs4all.nl/dos2unix/COPYING.txt
+   https://waterlander.net/dos2unix/doc/COPYING.txt
