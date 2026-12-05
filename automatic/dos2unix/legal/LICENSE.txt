@@ -1,5 +1,5 @@
 ﻿
-From: https://waterlan.home.xs4all.nl/dos2unix/COPYING.txt
+From: https://waterlander.net/dos2unix/doc/COPYING.txt
 
 LICENSE
 
