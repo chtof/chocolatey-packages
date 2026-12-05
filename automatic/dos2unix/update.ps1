@@ -4,7 +4,8 @@ import-module au
 function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 
 function global:au_GetLatest {
-    $releases = 'https://waterlan.home.xs4all.nl/dos2unix.html'
+    #$releases = 'https://waterlan.home.xs4all.nl/dos2unix.html'
+    $releases = 'https://waterlander.net/dos2unix/'
     $regex32  = 'dos2unix-([\d\.]+)-win32-nls.zip$'
     $regex64  = 'dos2unix-(?<Version>[\d\.]+)-win64-nls.zip$'
 
@@ -14,8 +15,8 @@ function global:au_GetLatest {
 
     return @{
         Version = $matches.Version
-        URL32   = 'https://waterlan.home.xs4all.nl/' + $url32.href
-        URL64   = 'https://waterlan.home.xs4all.nl/' + $url64.href
+        URL32   = $releases + $url32.href
+        URL64   = $releases + $url64.href
     }
 }
 
