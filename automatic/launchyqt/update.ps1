@@ -6,7 +6,7 @@ function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 function global:au_GetLatest {
    return github_GetInfo -ArgumentList @{
         repository = 'samsonwang/LaunchyQt'
-        regex64    = 'Launchy-([\d\.]+)-win-x64.7z$'
+        regex64    = 'Launchy-v?([\d\.]+)-win-x64.7z$'
    }
 }
 
