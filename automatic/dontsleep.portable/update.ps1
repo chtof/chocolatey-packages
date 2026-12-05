@@ -4,9 +4,8 @@ import-module au
 function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 
 function global:au_GetLatest {
-    $releases = 'https://www.softwareok.com/?seite=Microsoft/DontSleep'
-    $regex = "<title>Don't Sleep (?<Version>[\d\.]+) Prevent Shutdown, Stand By, Turn Off, Restart</title>"
-    $urlDownload = 'https://www.softwareok.com/Download/'
+    $releases = 'https://www.softwareok.com/?Download=DontSleep'
+    $regex    = "<title>Don't Sleep (?<Version>[\d\.]+) (Download|Prevent Shutdown, Stand By, Turn Off, Restart)</title>"
 
      (Invoke-WebRequest -Uri $releases) -match $regex | out-null
      return @{
