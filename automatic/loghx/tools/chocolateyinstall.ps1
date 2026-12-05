@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop';
-$url      = 'http://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_784.exe'
-$checksum = '384d808bdb881028be002b9d220329ed67b5eeb65cbdbdba1c6748a5114c9a88'
+$url      = 'http://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_786.zip'
+$checksum = '52bdd387bdfd052b77e4ba3cf51ab253abd27ddcaa7db874b6077b75dcce69f7'
 
 $url -match '.*/(?<File>.*\.(?<Extension>exe|zip))$' | Out-Null
 
