@@ -7,14 +7,14 @@ Package can be verified like this:
 
 1. Download:
 
-   x64: https://phoenixnap.dl.sourceforge.net/project/ffmpeg-batch/FFBatch_AV_Converter_3.3.0_64bit.exe
+   x64: https://phoenixnap.dl.sourceforge.net/project/ffmpeg-batch/FFBatch_AV_Converter_3.4.0_64bit.exe
 
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
    checksum type: sha256
-   checksum64: 45AED7C9AD72D2BDB6877C72C1882CEB5ED0C29283623A87935762526020608F
+   checksum64: 19A892DA8168171381CD03D2784DAAABA9EB457E3F5C35B463599E8C94CA65E2
 
 File 'LICENSE.txt' is obtained from:
    https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode.txt
