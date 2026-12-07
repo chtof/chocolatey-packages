@@ -6,7 +6,7 @@ function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 
 function global:au_GetLatest {
    return github_GetInfo -ArgumentList @{
-        repository = 'jedisct1/dnscrypt-proxy'
+        repository = 'dnscrypt/dnscrypt-proxy'        
         regex32    = 'dnscrypt-proxy-win32-([\d\.]+(-beta\.[\d]+)?).zip$'
         regex64    = 'dnscrypt-proxy-win64-(?<Version>[\d\.]+(-beta\.[\d]+)?).zip$'
    }
