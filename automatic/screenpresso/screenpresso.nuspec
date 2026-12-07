@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>screenpresso</id>
-    <version>2.4.3.0</version>
+    <version>2.4.7.0</version>
   <packageSourceUrl>https://bitbucket.org/learnpulse/screenpresso-chocolatey</packageSourceUrl>
     <title>Screenpresso</title>
     <authors>Learnpulse SAS</authors>
