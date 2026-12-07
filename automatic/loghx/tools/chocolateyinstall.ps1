@@ -1,5 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
-$url      = 'http://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_786.zip'
+$toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
+
+$url      = 'https://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_786.zip'
 $checksum = '52bdd387bdfd052b77e4ba3cf51ab253abd27ddcaa7db874b6077b75dcce69f7'
 
 $url -match '.*/(?<File>.*\.(?<Extension>exe|zip))$' | Out-Null
@@ -7,12 +9,11 @@ $url -match '.*/(?<File>.*\.(?<Extension>exe|zip))$' | Out-Null
 If ($matches.Extension -eq "zip") {  
   $packageArgs = @{
     packageName   = $env:ChocolateyPackageName
-    destination   = "$toolsDir"
-    file          = "$toolsDir\$file"
+    url           = $url
+    destination   = "$toolsDir"    
   }
 
-  Get-ChocolateyUnzip @packageArgs
-  Remove-Item $packageArgs.file
+  Install-ChocolateyZipPackage @packageArgs  
 
   $packageArgs = @{
     packageName   = $env:ChocolateyPackageName
