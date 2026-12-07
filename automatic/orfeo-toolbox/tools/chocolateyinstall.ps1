@@ -1,13 +1,13 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$version = '9.1.1'
+$version = '10.0.0'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = "$toolsDir"
 
-  url64         = 'https://www.orfeo-toolbox.org/packages/OTB-9.1.1-Win64.zip'
-  checksum64    = 'cad347fab00fb7e183b056e41460afd12537b4a16041f40a78003135f159255a'
+  url64         = 'https://www.orfeo-toolbox.org/sdc_download/4304/?key=1g2gpuahjdndwo9oczxm1dnvy6h2lq'
+  checksum64    = '5c6e52b3cea9e23b7622d20bcfd763bce43156180bebf2fcaae710bcaa18591b'
   checksumType64= 'sha256'
 }
 
