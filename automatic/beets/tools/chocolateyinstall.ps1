@@ -1,5 +1,5 @@
 ﻿Update-SessionEnvironment
-$version = '2.14.1'
+$version = '2.15.0'
  
 $proxy = Get-EffectiveProxy
 if ($proxy) {
