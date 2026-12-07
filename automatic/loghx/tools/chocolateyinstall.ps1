@@ -10,6 +10,7 @@ If ($matches.Extension -eq "zip") {
   $packageArgs = @{
     packageName   = $env:ChocolateyPackageName
     url           = $url
+    checksum      = $checksum
     destination   = "$toolsDir"    
   }
 
@@ -28,7 +29,7 @@ If ($matches.Extension -eq "zip") {
   packageName   = $env:ChocolateyPackageName
 
   url           = $url
-  checksum      = '384d808bdb881028be002b9d220329ed67b5eeb65cbdbdba1c6748a5114c9a88'
+  checksum      = $checksum
   checksumType  = 'sha256'
 
   silentArgs    = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
