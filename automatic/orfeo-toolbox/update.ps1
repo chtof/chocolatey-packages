@@ -2,13 +2,12 @@
 import-module au
 
 function global:au_GetLatest {
-     $releases = 'https://www.orfeo-toolbox.org/download/'   
-	 #$regex64  = 'OTB-(?<Version>[\d\.]+)(-rc)?(?<VersionRC>\d+)?-Win64.zip'
-     $regex_url64   = 'https://www.orfeo-toolbox.org/sdc_download/4295/'
+     $releases = 'https://www.orfeo-toolbox.org/download/'	      
+     $regex_url64   = 'https://www.orfeo-toolbox.org/sdc_download/[\d]+/'
      $regex_version = 'filename="OTB-(?<Version>[\d\.]+)-win64.zip"'
 
      $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
-     $url64         = ($download_page.links | ? href -match $regex_url64).href
+     $url64         = (($download_page.links | ? href -match $regex_url64).href) | Select -First 1
 
      # attachment; filename="OTB-9.1.1-win64.zip"
      (Invoke-WebRequest -Uri $url64 -UseBasicParsing -method Head).Headers["Content-Disposition"] -match $regex_version | Out-Null
