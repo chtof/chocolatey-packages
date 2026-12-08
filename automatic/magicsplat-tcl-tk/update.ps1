@@ -4,17 +4,19 @@ function global:au_BeforeUpdate { Get-RemoteFiles -NoSuffix -Purge }
 
 function global:au_GetLatest {
   $releases = 'https://sourceforge.net/projects/magicsplat/files/magicsplat-tcl/'
-  $regex32 = 'tcl-[\d\.]+-installer-[\d\.]+-x86.msi'
-  $regex64 = 'tcl-[\d\.]+-installer-(?<Version>[\d\.]+)-x64.msi'
+  $regex32 = '(?<File32>tcl-[\d\.]+-installer-[\d\.]+-x86.msi)'
+  $regex64 = '(?<File64>tcl-[\d\.]+-installer-(?<Version>[\d\.]+)-x64.msi)'
 
-  $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
+  $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing  
   $url32 = $download_page.links | Sort -Descending -Property href | ? href -match $regex32 | Select -First 1
+  $file32 = $matches.File32
   $url64 = $download_page.links | Sort -Descending -Property href | ? href -match $regex64 | Select -First 1
+  $file64 = $matches.File64
 
   return @{
     Version = $matches.Version
-    URL32   = (Get-RedirectedUrl $url32.href) -Replace ('\?viasf=1', '')
-    URL64   = (Get-RedirectedUrl $url64.href) -Replace ('\?viasf=1', '')
+    URL32   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file32))    
+    URL64   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file64))
   }
 }
 
