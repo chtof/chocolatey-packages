@@ -7,8 +7,8 @@ $packageArgs = @{
   unzipLocation  = "$toolsDir"
   
 
-  url64bit       = 'https://cdn.kde.org/ci-builds/kdevelop/kdevelop/master/windows/kdevelop-master-7124-windows-cl-msvc2022-x86_64.7z'
-  checksum64     = '64ed4d2f813cedd0f116f23cbe5fb47df35fbbc95a5a23734433158eb8f385d6'
+  url64bit       = 'https://cdn.kde.org/ci-builds/kdevelop/kdevelop/master/windows/kdevelop-master-7134-windows-cl-msvc2022-x86_64.7z'
+  checksum64     = '9f53c860284b77a9daf60826feea35629bb7c98106ec0d918ca493db8e5675fe'
   checksumType64 = 'sha256'
 }
 
