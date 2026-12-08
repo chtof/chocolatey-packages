@@ -1,8 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url      = 'https://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_786.zip'
-$checksum = '52bdd387bdfd052b77e4ba3cf51ab253abd27ddcaa7db874b6077b75dcce69f7'
+$url          = 'https://rx4hx.qrz.ru/files/loghx/LogHX3Setup_build_786.zip'
+$checksum     = '52bdd387bdfd052b77e4ba3cf51ab253abd27ddcaa7db874b6077b75dcce69f7'
+$checksumType = 'sha256'
 
 $url -match '.*/(?<File>.*\.(?<Extension>exe|zip))$' | Out-Null
 
@@ -11,6 +12,7 @@ If ($matches.Extension -eq "zip") {
     packageName   = $env:ChocolateyPackageName
     url           = $url
     checksum      = $checksum
+    checksumType  = $checksumType
     destination   = "$toolsDir"    
   }
 
@@ -30,7 +32,7 @@ If ($matches.Extension -eq "zip") {
 
   url           = $url
   checksum      = $checksum
-  checksumType  = 'sha256'
+  checksumType  = $checksumType
 
   silentArgs    = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
   }
