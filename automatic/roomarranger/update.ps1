@@ -8,18 +8,22 @@ function global:au_GetLatest {
 
   $releases = 'https://www.roomarranger.com'
   $regex = '<span id="dlbox_verno">(?<Version>[\d\.]+)</span>'
+  
 
-  (Invoke-WebRequest -Uri $releases) -match $regex | Out-Null
+  $download_page = (Invoke-WebRequest -Uri $releases -UseBasicParsing)
+  $download_page -match $regex | Out-Null
   $version = $matches.Version
   If ($version -match '^[\d]+$') {
     $version = $version -Replace '^([\d]+)$', '$1.0'
   }
 
-  $version_url = $version -Replace '\.', ''
+  $regex = '"downloadUrl": "(?<url64>https://.*/rooarr[\d]+(_64bit)?.exe)"'
+  $download_page -match $regex | Out-Null
+
 
   return @{
       Version = $version
-      URL64   = 'https://f000.backblazeb2.com/file/rooarr/rooarr' + $version_url + '_64bit.exe'      
+      URL64   = $matches.url64      
     }
 }
 
