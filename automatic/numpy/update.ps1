@@ -12,13 +12,14 @@
 	}
 } #>
 
-function global:au_GetLatest {
-	$url = Get-RedirectedUrl 'https://github.com/numpy/numpy/releases/latest'
+function global:au_GetLatest {	
+	$releases = 'https://pypi.org/project/numpy/'
+	$regex = "class=`"project-header__name`">numpy (?<Version>[\d\.]+)<"
+	$download_page = (Invoke-WebRequest -Uri $releases -UseBasicParsing) -match $regex
 	
 	return @{
-		Version = $url -replace '.*/v([\d\.]+)$', '$1'
-	}
-   
+		Version = $matches.Version
+	} 
 }
 
 
