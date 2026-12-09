@@ -14,4 +14,6 @@ Other functionality is also provided, includes
 
 For further details on all functionality provided, please see the individual Product pages as the exact functionality can depend on the product or simulator used.
 
+Full functionality requires the registered (paid) version.
+
 ![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/automatic/fsuipc/screenshot.png)
