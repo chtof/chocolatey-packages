@@ -5,8 +5,8 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = "$toolsDir"
 
-  url           = 'http://ftp.fau.de/eclipse/technology/epp/downloads/release/2026-09/R/eclipse-cpp-2026-09-R-win32-x86_64.zip'
-  checksum      = 'd3f15924674e781ea1e87d8104535cde0626fce9113d30badafb1908dcdaef78'
+  url           = 'http://ftp.fau.de/eclipse/technology/epp/downloads/release/2026-12/R/eclipse-cpp-2026-12-R-win32-x86_64.zip'
+  checksum      = 'd226c89e212ab9ef3949aed712645fbc67061f3c498b2f807397090f060c57e7'
   checksumType  = 'sha256'
 }
 
