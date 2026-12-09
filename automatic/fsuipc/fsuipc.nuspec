@@ -38,7 +38,10 @@ Full functionality requires the registered (paid) version.
 
 ![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/automatic/fsuipc/screenshot.png)
 ]]></description>
-    <!-- <releaseNotes>__REPLACE_OR_REMOVE__MarkDown_Okay</releaseNotes> -->
+    <!-- <releaseNotes>__REPLACE_OR_REMOVE__MarkDown_Okay</releaseNotes> -->    
+  <dependencies>
+    <dependency id="vcredist140" version="14.52.37029" />
+  </dependencies>  
   </metadata>
   <files>
     <file src="tools\**" target="tools" />
