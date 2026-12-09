@@ -4,8 +4,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
   destination = "$toolsDir"
-  file        = "$toolsDir\dos2unix-7.5.7-win32-nls.zip"
-  file64      = "$toolsDir\dos2unix-7.5.7-win64-nls.zip"
+  file        = "$toolsDir\dos2unix-7.5.8-win32-nls.zip"
+  file64      = "$toolsDir\dos2unix-7.5.8-win64-nls.zip"
 }
 
 Get-ChocolateyUnzip @packageArgs
