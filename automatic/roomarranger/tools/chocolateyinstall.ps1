@@ -4,7 +4,7 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
   destination = "$toolsDir"  
-  file64      = "$toolsDir\rooarr1130_64bit.exe"
+  file64      = "$toolsDir\rooarr1200_64bit.exe"
   silentArgs	= '/S'
 }
 

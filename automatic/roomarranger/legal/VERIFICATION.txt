@@ -7,14 +7,14 @@ Package can be verified like this:
  
 1. Download:
  
-   x64: https://f000.backblazeb2.com/file/rooarr/rooarr1130_64bit.exe
+   x64: https://f000.backblazeb2.com/file/rooarr/rooarr1200_64bit.exe
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum64: 0819FDD09E7C879AC825B16BB5601E86FF1B385E74D36E7AE5D5AC5E3F0ABCBD
+   checksum64: 5BDE94B60B7DC14DCDD1930A15F9199BA653E726F2018D6C542A4566874BC1CE
  
 File 'LICENSE.txt' is obtained from:
    http://www.roomarranger.com/wiki/doku.php?id=license_agreement
