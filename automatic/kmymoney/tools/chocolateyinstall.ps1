@@ -3,10 +3,10 @@ $packageName= 'kmymoney'
 
 $packageArgs = @{
   packageName    = $packageName    
-  url64          = 'https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/kmymoney-5.2-6092-windows-cl-msvc2022-x86_64.exe'  
+  url64          = 'https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/kmymoney-5.2-6334-windows-cl-msvc2026-x86_64.exe'  
 
   checksumType   = 'sha256'
-  checksum64     = 'f1ae45eff4c6b4109ced1e31efc7a54c71336f11294ffa15f703fa4cfa24342d'
+  checksum64     = '919393bb1e4041131510f1e162e97a54fe2d1654d522a418b463b31b83019a8f'
   checksumType64 = 'sha256'
   
   silentArgs     = '/S'
