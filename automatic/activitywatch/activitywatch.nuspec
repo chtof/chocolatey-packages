@@ -27,6 +27,13 @@ Currently active browser tab and it's title and URL
 Keyboard and mouse activity, to detect if you are afk or not
 It is up to you as user to collect as much as you want, or as little as you want (and we hope some of you will help write watchers so we can collect more).
 
+### Package Parameters
+
+* `/CURRENTUSER` - Install for the current user (default).
+* `/ALLUSERS` - Install for all users.
+
+Example: `choco install activitywatch --params "'/ALLUSERS'"`
+
 ![screenshot](https://cdn.jsdelivr.net/gh/chtof/chocolatey-packages/automatic/activitywatch/screenshot.png)
 ]]></description>
     <releaseNotes>https://activitywatch.readthedocs.io/en/latest/changelog.html</releaseNotes>
