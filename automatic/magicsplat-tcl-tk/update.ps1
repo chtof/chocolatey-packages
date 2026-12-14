@@ -15,8 +15,8 @@ function global:au_GetLatest {
 
   return @{
     Version = $matches.Version
-    URL32   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file32))    
-    URL64   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file64))
+    URL32   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file32)) -Replace '\?viasf=.*',''
+    URL64   = (Get-RedirectedUrl ('https://download.sourceforge.net/project/magicsplat/magicsplat-tcl/' + $file64)) -Replace '\?viasf=.*',''
   }
 }
 
