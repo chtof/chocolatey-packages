@@ -9,7 +9,7 @@ function global:au_GetLatest {
 
      return @{
         Version = $matches.Version
-        URL32 = 'https://www.evga.com' + $url.href
+        URL32 = 'https://www.evga.com/software' + $url.href
     }
 }
 
