@@ -2,7 +2,19 @@
 import-module au
 
 function global:au_BeforeUpdate {
-   Get-RemoteFiles -NoSuffix -Purge
+    Write-Host ">>> au_BeforeUpdate exécuté"
+
+    $original = (Get-Command Get-RemoteFiles -CommandType Function).ScriptBlock
+
+    Set-Item Function:\Get-RemoteFiles -Value {
+        Write-Host ">>> Get-RemoteFiles appelé"
+        Write-Host "Arguments : $($args -join ', ')"
+        Get-PSCallStack | ForEach-Object {
+            Write-Host "$($_.Command) - $($_.Location)"
+        }
+
+        & $original @args
+    }.GetNewClosure()
 }
 
 
@@ -32,4 +44,4 @@ function global:au_SearchReplace {
     }
 }
 
-update -NoCheckUrl -checksumFor none
+update -ChecksumFor none -NoCheckUrl
