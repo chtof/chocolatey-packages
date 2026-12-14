@@ -7,7 +7,7 @@ Get-ChildItem -Directory -Path $toolsDir -Filter Launchy* | Remove-Item -Force -
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   destination   = "$toolsDir"
-  file64        = "$toolsDir\Launchy-v3.1.10-win-x64.7z"
+  file64        = "$toolsDir\Launchy-v3.1.11-win-x64.7z"
 }
 
 Get-ChocolateyUnzip @packageArgs
