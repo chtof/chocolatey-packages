@@ -1,7 +1,7 @@
 import-module au
 
 function global:au_GetLatest {
-    $releases = 'https://www.microchip.com/en-us/tools-resources/develop/microchip-studio'
+    $releases = 'https://www.microchip.com/en-us/tools-resources/develop/microchip-studio'    
     $regex    = 'as-installer-(?<Version>[\d\.]+)-full.exe'
 
     <#$ie = New-Object -com internetexplorer.application
@@ -54,4 +54,4 @@ function global:au_SearchReplace {
     }
 }
 
-update
+update -noCheckUrl
