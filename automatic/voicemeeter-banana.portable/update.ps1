@@ -30,8 +30,7 @@ function global:au_SearchReplace {
         }
 
         "tools\chocolateyinstall.ps1" = @{
-          "(?i)(^\s*File\s*=\s*`"[$]toolsDir\\)(.*)`""           = "`$1$($Latest.FileName32)`""
-          "(?i)(^\s*FileFullPath\s*=\s*`"[$]toolsDir\\)(.*)`""   = "`$1$($Latest.FileName32)`""
+          "(?i)(^\s*File\s*=\s*`"[$]toolsDir\\)(.*)`""           = "`$1$($Latest.FileName32)`""          
         }
     }
 }
