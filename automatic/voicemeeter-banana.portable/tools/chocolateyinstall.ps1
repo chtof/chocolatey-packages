@@ -12,7 +12,7 @@ Remove-Item -Path $packageArgs.file
 
 $packageArgs = @{
   packageName  = $env:ChocolateyPackageName  
-  fileFullPath = "$toolsDir\VoicemeeterSetup_v2134.zip"
+  fileFullPath = (Get-ChildItem "$toolsDir" -Filter '*.exe').FullName
 }
 
 Start-Process "AutoHotKey" -Verb runas -ArgumentList "`"$toolsDir\chocolateyinstall.ahk`""
