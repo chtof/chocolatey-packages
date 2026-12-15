@@ -4,7 +4,7 @@ $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
   destination = "$toolsDir"
-  FileFullPath= "$toolsDir\VoicemeeterSetup_v2130.zip"
+  FileFullPath= "$toolsDir\VoicemeeterSetup_v2134.zip"
 }
 Get-ChocolateyUnzip @packageArgs
 

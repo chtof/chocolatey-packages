@@ -6,7 +6,7 @@ $packageArgs = @{
   unzipLocation  = "$toolsDir"
 
   url64          = 'https://www.ocenaudio.com/downloads/index.php/ocenaudio_windows64.zip'  
-  checksum64     = '201bd42a7cbe66db24c57ce67b4550584578783fba1ef1e1fc4b73adb81e76d5'
+  checksum64     = 'f546cd18bd8f7c13ba73811b9ad513f7ceabe98dfd38c1a8368b28b5817bd263'
   checksumType64 = 'sha256'
 }
 
