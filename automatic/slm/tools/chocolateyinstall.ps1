@@ -5,7 +5,7 @@ $packageArgs = @{
   filetype     = 'MSI'
 
   url          = 'https://download.softros.com/SoftrosLANMessengerSetup.msi'
-  checksum     = 'f518781bd76a3a1e8b6c3687516619f6dd4b88292871e99d8d31e8eecd6b2e2b'
+  checksum     = '1c9aabcc86d97326933f3bfbf1ab9e778faa7cbb3840d997df935f8e4c1ac98a'
   checksumType = 'sha256'
 
   silentArgs   = "/qn /norestart /l*v `"$($env:TEMP)\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`""
