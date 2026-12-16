@@ -16,8 +16,8 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   filetype      = 'MSI'
 
-  url64         = 'https://binaries.webex.com/WebexDesktop-Win-64-Gold/20261103185347/Webex.msi'
-  checksum64    = '377c529583527ca22f11980bb3a9d73328470a9b5ba6c747c9e826b2512885a5'
+  url64         = 'https://binaries.webex.com/WebexDesktop-Win-64-Gold/20261208221730/Webex.msi'
+  checksum64    = 'a50f7432fc1b542b1499f2c3853ae175870045d7de5a89d28263eb92373b2b0d'
   checksumType64= 'sha256'
 
   silentArgs    = "$sa /qn /norestart /l*v `"$env:TEMP\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`" AUTOOC=0"
