@@ -5,8 +5,8 @@ $params = @{
   fileType       = 'EXE'
   silentArgs     = '/S'   
 
-  url64bit       = 'https://cdn.kde.org/ci-builds/kdevelop/kdevelop/master/windows/kdevelop-master-7165-windows-cl-msvc2026-x86_64.exe'
-  checksum64     = '1c514f55439379452256deb865b7eef4192cb61c103c0afe80833f7a46959779'
+  url64bit       = 'https://cdn.kde.org/ci-builds/kdevelop/kdevelop/master/windows/kdevelop-master-7167-windows-cl-msvc2026-x86_64.exe'
+  checksum64     = 'c396271bd863d26b98b0111e689703dac2d34ebba238bb1c20988b3eb31c517d'
   checksumType64 = 'sha256'
 }
 
