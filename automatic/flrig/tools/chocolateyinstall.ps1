@@ -9,7 +9,7 @@ if ($pp['DIR']){
 
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName  
-  file        = "$toolsDir\flrig-2.0.12_setup.exe"
+  file        = "$toolsDir\flrig-2.0.13_setup.exe"
   silentArgs  = $silentArgs
 }
 
