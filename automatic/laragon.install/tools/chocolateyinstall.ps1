@@ -33,9 +33,9 @@ $packageArgs = @{
   packageName   = "$env:ChocolateyPackageName"
   unzipLocation = "$toolsDir"
   fileType      = 'EXE'
-  url64         = 'https://github.com//leokhoa/laragon/releases/download/8.10.0/laragon-wamp.exe'
+  url64         = 'https://github.com//leokhoa/laragon/releases/download/8.11.0/laragon-wamp.exe'
 
-  checksum64    = '8639855d2873004a37ca82a1eb567e344af40c2cdcfe2a63bac37b01597a529e'
+  checksum64    = '952b07bf35bcef8cc19280491ddb3507067526b28e6dbcc3c3c9019f78f26b0d'
   checksumType  = 'sha256'
   
   silentArgs  = "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /components= /tasks=""$tasks"""
