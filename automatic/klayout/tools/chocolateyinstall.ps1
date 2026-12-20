@@ -3,12 +3,12 @@
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
 
-  url           = 'https://www.klayout.org/downloads/Windows/klayout-0.30.13-win32-install.exe'
-  checksum      = '6cf4dfd7fe2a5601bf8be2221403e23f5cbf47deef8b8287abb243a0fe789858'
+  url           = 'https://www.klayout.org/downloads/Windows/klayout-0.30.14-win32-install.exe'
+  checksum      = 'df37f7894c65f7887483d65c5402f451b540a2b97e7c0608394ec3424c94a55e'
   checksumType  = 'sha256'
 
-  url64         = 'https://www.klayout.org/downloads/Windows/klayout-0.30.13-win64-install.exe'
-  checksum64    = '3cc689de2981751e2e8ea9e1c8e0db23cece6b45bf85df7ca7ba3873a71ea154'
+  url64         = 'https://www.klayout.org/downloads/Windows/klayout-0.30.14-win64-install.exe'
+  checksum64    = '7de7ef5510461d5f6bc6d1d81582f15d2949a34058b899f4924b57a7e21c26f0'
 
   checksumType64= 'sha256'
 
