@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://www.phoner.de/PhonerLiteSetup_3.50.exe
-   x64: https://www.phoner.de/PhonerLiteSetup_3.50.exe
+   x32: https://www.phoner.de/PhonerLiteSetup_3.51.exe
+   x64: https://www.phoner.de/PhonerLiteSetup_3.51.exe
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 156FCD05254D34EBBE0BECE2FAD46004CB8DAAEC36383125E5E5A93D0C671B4F
-   checksum64: 156FCD05254D34EBBE0BECE2FAD46004CB8DAAEC36383125E5E5A93D0C671B4F
+   checksum32: 264146BDE00744C46E2939E70FA358B2E5471B47006639CF98809AD0DB53F36C
+   checksum64: 264146BDE00744C46E2939E70FA358B2E5471B47006639CF98809AD0DB53F36C
  
 File 'LICENSE.txt' is obtained from:
    http://phonerlite.de/license_en.htm
