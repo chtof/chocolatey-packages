@@ -3,12 +3,12 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
     
-  url            = 'https://dl.basilisk-browser.org/basilisk-20261101213439.win32.installer.exe'
-  checksum       = 'af4afd73912b71f5b8a3769983bbf882a8a6de1c6434d001e1cdd3d943bba6e6'
+  url            = 'https://dl.basilisk-browser.org/basilisk-20261218215430.win32.installer.exe'
+  checksum       = '4961e52f8844c8900ef9abba87824c91dc4365433a3138b230b17a0f48f86133'
   checksumType   = 'sha256'
 
-  url64          = 'https://dl.basilisk-browser.org/basilisk-20261101224804.win64.installer.exe'
-  checksum64     = 'c4670da9828d6f1c565d02eee8e7a1772bb6b6728b39cf4f682987b104d1b3bb'
+  url64          = 'https://dl.basilisk-browser.org/basilisk-20261218230007.win64.installer.exe'
+  checksum64     = '3648f5b545003380eed12c5164905ecb4eeeecbcf4984fe35a0f130ec8939a95'
   checksumType64 = 'sha256'
 
   silentArgs     = "/S"
