@@ -9,7 +9,7 @@ if ($pp['T'] -eq 'true') { $silentArgs += ' /T' }
 
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
-  file        = "$toolsDir\weasel-0.17.4.0-installer.exe"
+  file        = "$toolsDir\weasel-0.18.0.0-installer.exe"
   silentArgs  = "$silentArgs"
 }
 
