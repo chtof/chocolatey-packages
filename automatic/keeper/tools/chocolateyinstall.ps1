@@ -5,11 +5,11 @@ $packageArgs = @{
   packageName     = $env:ChocolateyPackageName  
 
   url             = 'https://www.keepersecurity.com/desktop_electron/Win32/KeeperSetup32.msi'
-  checksum        = '6b29545d71908b15cd6e51c5441bcf092fdfd9e874cf5d526ec9475908743a10'
+  checksum        = '946f60def2f077c004398a027ae496afc23aa9d3b1b77c3e888640e9345d3b9a'
   checksumType    = 'sha256'  
 
   url64           = 'https://www.keepersecurity.com/desktop_electron/packages/KeeperPasswordManager.msixbundle'
-  checksum64      = '6dea603a3fe9b1505a34997a685f3d4bd4912469b02f9457c73e9da4a244bbd2'
+  checksum64      = '13a3ee56c04e0eaa759511661762ebd90c61b48abb9fe7c03ab72a2a697ef570'
   checksumType64  = 'sha256'  
 
   silentArgs      = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'

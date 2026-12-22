@@ -24,8 +24,8 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'EXE'
 
-  url           = 'https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4/activitywatch-v0.14.4-windows-x86_64.zip'
-  checksum      = 'd852e29e9b14b2e995b795f33540db992557b65b7b20fcdac4eb00a481860667'
+  url           = 'https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.5/activitywatch-v0.14.5-windows-x86_64.zip'
+  checksum      = '9c8d52034f44afdc896e610244becc4550295c299d7cadf46d24a9d1766a4ed1'
   checksumType  = 'sha256'
 
   silentArgs    = '/VERYSILENT /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS $scopeArgs'
