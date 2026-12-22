@@ -5,7 +5,7 @@ $packageArgs = @{
   filetype     = 'MSI'
 
   url          = 'https://www.realpopup.it/files/RealPopupSetup.msi'
-  checksum     = 'c3df0acc02b60fed180bf9e9c72f46b7309d8c94b83ecafa1379f2df62b43baa'
+  checksum     = 'd479da8c46c8a8c91f83dc9205f18df097144572a8a35285f6ab10b0889e2c4c'
   checksumType = 'sha256'
 
   silentArgs   = "/qn /norestart /l*v `"$env:TEMP\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`""

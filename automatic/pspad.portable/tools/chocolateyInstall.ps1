@@ -9,13 +9,13 @@ $packageArgs = @{
   unzipLocation  = "$toolsDir"
   file           = Get-Item -path $toolsDir\*.zip
 
-  url			       = 'https://www.pspad.com/files/pspad/pspad553en.zip'
+  url			       = 'https://www.pspad.com/files/pspad/pspad600en.zip'
   checksumType	 = 'sha256'
-  checksum	   	 = 'b0d40baa504ef31b00e85f30171e4658d5459d076cfbb6cb8d4517835de5df2e'
+  checksum	   	 = 'abfcd1d771db4f35aaed7d61462d71ae76e3cd768edb18a1f93de0f17605d65a'
 
-  url64          = 'https://www.pspad.com/files/pspad/pspad553en_x64.zip'
+  url64          = 'https://www.pspad.com/files/pspad/pspad600en_x64.zip'
   checksumType64 = 'sha256'
-  checksum64     = 'f4a5fa970e6c70a0f206fe7775b768a28efa90bb4a5040661b90dee7d3e83fb6'
+  checksum64     = '9b6bfed645ca642865931b573cc6a33be80316f7df5d080f9a1c3e39188a46c8'
 }
 
 # prevent chocolatey from creating shims for supplementary executables
