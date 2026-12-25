@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
     
-  url64         = 'https://build.openmodelica.org/omc/builds/windows/releases/1.27/1/64bit/OpenModelica-v1.27.1-64bit.exe'
-  checksum64    = 'b7479c752e11648e7859341f986aa981a400ef3071e8e718101a8375037eaa8d'
+  url64         = 'https://build.openmodelica.org/omc/builds/windows/releases/1.28/0/64bit/OpenModelica-v1.28.0-64bit.exe'
+  checksum64    = 'd48e6526fc951391fce2523984656d6aede7d162eb71c7da5ec8c005c2a9d3bb'
   checksumType64= 'sha256'
   
   silentArgs	= '/S'
