@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://github.com//Crypto-Notepad/Crypto-Notepad/releases/download/v1.8.0/Crypto.Notepad.zip
-   x64: https://github.com//Crypto-Notepad/Crypto-Notepad/releases/download/v1.8.0/Crypto.Notepad.zip
+   x32: https://github.com//Crypto-Notepad/Crypto-Notepad/releases/download/v2.0.0/Crypto.Notepad.zip
+   x64: https://github.com//Crypto-Notepad/Crypto-Notepad/releases/download/v2.0.0/Crypto.Notepad.zip
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: FEC3B30C32148818F682CC639EBD0BA9A2812D6D21683DD64FBEB5BB3B892232
-   checksum64: FEC3B30C32148818F682CC639EBD0BA9A2812D6D21683DD64FBEB5BB3B892232
+   checksum32: 187540C33A20665CEB3D0E5604478362AE67B597B0A78B6BAC3B3E7D0F9FE762
+   checksum64: 187540C33A20665CEB3D0E5604478362AE67B597B0A78B6BAC3B3E7D0F9FE762
  
 File 'LICENSE.txt' is obtained from:
    https://raw.githubusercontent.com/Crypto-Notepad/Crypto-Notepad/master/LICENSE
