@@ -7,16 +7,16 @@ Package can be verified like this:
  
 1. Download:
  
-   x32: https://github.com//charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_i386.zip
-   x64: https://github.com//charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip
+   x32: https://github.com//charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_i386.zip
+   x64: https://github.com//charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_x86_64.zip
   
 2. You can use one of the following methods to obtain the SHA256 checksum:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
  
    checksum type: sha256
-   checksum32: 9520AA178E2FAB8B6A3D7E574B7919895EB96499CF47EDF27434963CF39FE34D
-   checksum64: 343B25C1D1942B42713822A5FCFDFE39FBA2EB9059E190729C5D45E0307990FF
+   checksum32: 5788FDAD2E962F5758CC3AC657DE44A15E06D09778BEC69183B728A8006FDB64
+   checksum64: AF5DD88AC140A36BBCD5810B239FD3DE09EA33CC85E1AEC425F870FDCA961C95
  
 File 'LICENSE.txt' is obtained from:
    https://raw.githubusercontent.com/charmbracelet/glow/master/LICENSE
