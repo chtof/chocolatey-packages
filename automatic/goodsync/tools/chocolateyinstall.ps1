@@ -5,7 +5,7 @@ $packageArgs = @{
   filetype       = "MSI"
 
   url            = 'https://services.goodsync.com/download/GoodSync-vsub-Server-Setup.exe'
-  checksum       = 'D32922BF0ACF12055F533B79F2956D779EABA241BF7FB85464201E6E268D3E19'
+  checksum       = ''
   checksumType   = 'sha256'
 
   silentArgs     = "/qn /norestart /l*v `"$($env:TEMP)\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`""
