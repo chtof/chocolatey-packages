@@ -8,7 +8,7 @@ function global:au_GetLatest {
     $expended_assets = 'https://github.com/' + $github_repository + '/releases/expanded_assets/v' + $matches.Version
 
     $download_page = Invoke-WebRequest -Uri $expended_assets -UseBasicParsing
-	$regex   = $github_repository + '/releases/download/.*/activitywatch[-_]v(?<Version>.*)-windows-x86_64.zip'
+	$regex   = $github_repository + '/releases/download/.*/activitywatch[-_]v(?<Version>.*)-windows-x86_64-setup.exe'
     $url = $download_page.links | ? href -match $regex | Select -First 1
 	
      return @{ 
