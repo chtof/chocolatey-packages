@@ -1,8 +1,8 @@
 ﻿$packageArgs = @{
   packageName  = $env:ChocolateyPackageName
 
-  url          = 'https://dnl.hamapps.com/JTAlert/e1c339e017938e8c2285100ca065f33b'
-  checksum     = '7164eb077ca5f84d96b761476777f5780b0c2f28c88e048d09b46c64c50c5295'
+  url          = 'https://dnl.hamapps.com/JTAlert/c10dd26c0f4551498a17745fa9b95b28'
+  checksum     = 'a0abde31c00c60f5cd4309c386a28a8decca25d6d5a36280cc2199b4fd406109'
   checksumType = 'sha256'
 
   silentArgs   = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /components=""'

@@ -5,7 +5,7 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
 
   url64          = 'https://www.hamrick.com/files/vuex6498.exe'
-  checksum64     = 'cddef5d920779808dd27e1bfd5b2613d0408c3aaf921dbe07699f353f7103545'
+  checksum64     = 'b109eb1f605187803591611352c903603fcc4a4f4d84105c01d4db680e2cdd1c'
   checksumType64 = 'sha256'
 }
 
